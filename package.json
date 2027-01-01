@@ -67,7 +67,7 @@
     "ava": "^8.0.1",
     "benchmark": "^2.1.4",
     "chalk": "^6.0.0",
-    "escape-goat": "^4.0.0",
+    "escape-goat": "^5.0.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.5.1",
     "npm-run-all2": "^9.0.3",
