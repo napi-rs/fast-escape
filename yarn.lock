@@ -427,7 +427,7 @@ __metadata:
     ava: "npm:^8.0.1"
     benchmark: "npm:^2.1.4"
     chalk: "npm:^6.0.0"
-    escape-goat: "npm:^4.0.0"
+    escape-goat: "npm:^5.0.0"
     husky: "npm:^9.1.7"
     lint-staged: "npm:^17.5.1"
     npm-run-all2: "npm:^9.0.3"
@@ -2126,10 +2126,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"escape-goat@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "escape-goat@npm:4.0.0"
-  checksum: 10c0/9d2a8314e2370f2dd9436d177f6b3b1773525df8f895c8f3e1acb716f5fd6b10b336cb1cd9862d4709b36eb207dbe33664838deca9c6d55b8371be4eebb972f6
+"escape-goat@npm:^5.0.0":
+  version: 5.0.0
+  resolution: "escape-goat@npm:5.0.0"
+  checksum: 10c0/9576c34ad2707dfb6cec055bb0fdf6b8b71ff95cc054f6ae788c3c1b1233f733cd52aee7d3ca24fb2e30f6009ed396c90993391034d8d206b3657dcd10a15b1c
   languageName: node
   linkType: hard
 
